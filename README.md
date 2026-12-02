@@ -2,7 +2,7 @@
 <p align="center">
 <h1 align="center">VGGT-Long: Chunk it, Loop it, Align it, Pushing VGGT's Limits on Kilometer-scale Long RGB Sequences</h1>
       <strong><h4 align="center"><a href="https://arxiv.org/abs/2507.16443" target="_blank">Paper</a> | <a href="http://xhslink.com/o/7p42O3mRctf" target="_blank">RedNote</a> | <a href="https://www.youtube.com/watch?v=xeRQGerAYOs" target="_blank">YouTube</a></h4></strong>
-      <h4 align="center"><i>Related Repo</i>:  <a href="https://github.com/DengKaiCQ/Pi-Long" target="_blank">Pi-Long</a> | <a href="https://github.com/ByteDance-Seed/Depth-Anything-3/blob/main/da3_streaming/README.md" target="_blank">DA3-Streaming</a> | <a href="https://github.com/msilaev/VGGT-Long-Gsplat" target="_blank">VGGT-Long-Gsplat</a> </h4> 
+      <h4 align="center"><i>Related Repo</i>:  <a href="https://github.com/DengKaiCQ/Pi-Long" target="_blank">Pi-Long</a> | <a href="https://github.com/ByteDance-Seed/Depth-Anything-3/blob/main/da3_streaming/README.md" target="_blank">DA3-Streaming</a> | <a href="https://github.com/ruixu15/vggt-long-plus-plus" target="_blank">VGGT-Long++</a> </h4> 
 </p>
 
 
@@ -25,6 +25,8 @@ https://github.com/user-attachments/assets/c7b9872c-f4ce-4a4e-911a-6ddcf039f871
 
 
 ### **News**
+
+`[30 Nov 2026]` We have replease VGGT-Long++. Check it out if you've interested in! ([Project Page](https://ruixu15.github.io/vggt-long-plus-plus/), [Paper](https://arxiv.org/abs/2611.41137), [Code](https://github.com/ruixu15/vggt-long-plus-plus))
 
 `[31 Jan 2026]` Accepted by ICRA 26, See you in Vienna.
 
